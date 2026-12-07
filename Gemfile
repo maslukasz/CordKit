@@ -10,6 +10,6 @@ group :development, :test do
   gem "rubocop", "~> 1.77"
   gem "rubocop-performance", "~> 1.25"
   gem "simplecov", "~> 0.22"
-  gem "webmock", "~> 3.24"
+  gem "webmock", "~> 4.1"
   gem "yard", "~> 0.9"
 end
